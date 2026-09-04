@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+*.wav
+*.mp3
+*.m4a
+*.tmp
+*.log
+.sf/
+.vscode/

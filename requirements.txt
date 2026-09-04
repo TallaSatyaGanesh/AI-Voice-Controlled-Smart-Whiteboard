@@ -1,0 +1,7 @@
+PyQt6>=6.4.0
+numpy>=1.22.0
+openai-whisper>=20230314
+SpeechRecognition>=3.10.0
+sounddevice>=0.4.6
+pyaudio>=0.2.13
+pillow>=9.0.0
