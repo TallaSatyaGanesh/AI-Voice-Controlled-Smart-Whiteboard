@@ -4,6 +4,8 @@ A complete, high-performance, modular Python-based AI application that listens t
 
 ---
 
+
+
 ## 🌟 Key Features
 
 1. **Speech-to-Text (OpenAI Whisper & Fallback)**
