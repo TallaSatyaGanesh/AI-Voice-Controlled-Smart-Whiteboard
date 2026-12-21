@@ -2,7 +2,7 @@
 
 A complete, high-performance, modular Python-based AI application that listens to the user's voice through the microphone (using **Whisper Speech-to-Text**) and dynamically renders real-time educational notes, geometric shapes, procedural vector object graphics, and canvas board controls on a digital whiteboard.
 
----
+-----
 
 
 
