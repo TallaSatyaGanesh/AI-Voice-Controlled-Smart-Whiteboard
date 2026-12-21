@@ -39,7 +39,7 @@ A complete, high-performance, modular Python-based AI application that listens t
    - Live Speech & AI Command Drawer Log.
    - Built-in **Voice Command Simulation Bar** for quick typing/testing without a microphone.
 
----
+-----
 
 ## 📁 Project Structure
 
